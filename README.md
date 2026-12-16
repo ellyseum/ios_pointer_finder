@@ -6,7 +6,7 @@ A 338K-parameter CNN that finds the iPhone Pointer-Control cursor in a screen ca
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Weights: CC-BY-4.0](https://img.shields.io/badge/Weights-CC--BY--4.0-lightgrey.svg)](LICENSE-WEIGHTS)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![Model: v0.7.0](https://img.shields.io/badge/model-v0.7.0-green.svg)](https://github.com/ellyseum/ios_pointer_finder/releases/tag/v0.7.0)
+[![Model: v0.7.1](https://img.shields.io/badge/model-v0.7.0-green.svg)](https://github.com/ellyseum/ios_pointer_finder/releases/tag/v0.7.0)
 [![Code style: ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
 When you pair a Bluetooth mouse with an iPhone, iOS draws a small "@-symbol" cursor on the
