@@ -64,6 +64,7 @@ For now (path A), call `PointerFinder` with a local `.safetensors` or `.pt` path
 
 ```python
 from inference import PointerFinder
+
 finder = PointerFinder.from_pretrained("./pointer_model_v0.7.0.safetensors")
 ```
 

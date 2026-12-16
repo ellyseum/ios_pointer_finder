@@ -53,7 +53,7 @@ jobs:
         run: |
           # Strip leading v to match pointer_model_vX.Y.Z_*.pt
           version="${TAG#v}"
-          ckpt=$(ls pointer_model_v${version}_*.pt 2>/dev/null | head -1 || true)
+          ckpt=$(find . -maxdepth 1 -name "pointer_model_v${version}_*.pt" -printf '%f\n' | head -1)
           if [ -z "$ckpt" ]; then
             echo "::warning::No checkpoint pointer_model_v${version}_*.pt found in repo. Release will only contain source artifacts."
             echo "found=false" >> "$GITHUB_OUTPUT"

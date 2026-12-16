@@ -122,12 +122,12 @@ with identical state and produce correlated augmentations across the batch.
 ## Inference
 
 ```python
-img = cv2.imread("snap.jpg")                  # BGR uint8, native size
+img = cv2.imread("snap.jpg")  # BGR uint8, native size
 small = cv2.resize(img, (TRAIN_W, TRAIN_H), AREA)
-x = ((small / 255.0) - 0.5) / 0.25            # standardize to ~[-2, 2]
-conf_logit, heatmap = model(x)                # 2-tuple, raw logits
-conf = sigmoid(conf_logit)                    # presence gate
-logits = heatmap[0, 0]                        # H×W
+x = ((small / 255.0) - 0.5) / 0.25  # standardize to ~[-2, 2]
+conf_logit, heatmap = model(x)  # 2-tuple, raw logits
+conf = sigmoid(conf_logit)  # presence gate
+logits = heatmap[0, 0]  # H×W
 flat = argmax(logits)
 iy, ix = unravel_index(flat)
 # Parabolic subpixel refinement on RAW LOGITS (sigmoid saturates near peak
