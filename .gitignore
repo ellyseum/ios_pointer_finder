@@ -71,3 +71,16 @@ dataset_v*/
 
 # Internal retrospective notes — not part of the OSS distribution
 reports/
+
+# Agentic development artifacts
+.claude/
+.cursor/
+.cursorrules
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.github/copilot-instructions.md
+.context/
+.omega/
+plans/
+docs/superpowers/
