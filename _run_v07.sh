@@ -13,7 +13,7 @@ set -e
 set -o pipefail
 cd "$(dirname "$0")"
 
-PY=/home/jocel/miniforge3/envs/cursor-ml/bin/python3
+PY="${PY:-python3}"
 LOG_DIR=/tmp/v07-train
 mkdir -p "$LOG_DIR"
 
